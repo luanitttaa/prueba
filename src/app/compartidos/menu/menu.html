@@ -1,0 +1,46 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <!--Le modificamos el nombre y reemplazamos "hret" por el componente con su ruta-->
+    <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" routerLink='/menu' role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i id="menu" class="bi bi-list"></i>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" routerLink='/productos'>Productos</a></li>
+            <li><a class="dropdown-item" routerLink='/contactos'>Contactos</a></li>
+            
+          </ul>
+        </li>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" routerLink='/inicio'>Inicio</a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link" routerLink='/ofertas'>Ofertas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink='/registro'>Registro</a>
+        </li>
+      </ul>
+      <form  class="d-flex" role="search">
+        <input id='buscador' class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search" />
+      </form>
+       <li class="nav-item">
+          <a class="nav-link active" aria-current="page" routerLink='/iniciosesion'><i id="iniciarsesion" class="bi bi-person-fill"></i></a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" routerLink='/favoritos'><i id="favoritos" class="bi bi-heart-fill"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" routerLink='/carrito'><i id="carrito" class="bi bi-cart3"></i></a>
+        </li>
+      
+    </div>
+  </div>
+</nav>

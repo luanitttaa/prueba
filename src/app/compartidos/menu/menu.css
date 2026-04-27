@@ -1,0 +1,34 @@
+nav {
+    height: 100px;
+}
+
+#menu {
+    font-size: 30px;
+}
+
+#iniciarsesion {
+    font-size: 25px;
+}
+
+#favoritos {
+    font-size: 20px;
+}
+
+#carrito {
+   font-size: 25px;
+}
+
+#buscador {
+    border-radius: 50px;
+    width: 400px;
+    background-color: rgba(224, 224, 224, 0.541);
+}
+.d-flex{
+    margin-left: auto;
+   position: absolute;
+   left: 50%;
+   transform: translateX(-50%);
+}
+li{
+    list-style: none;
+}
