@@ -1,4 +1,5 @@
 nav {
+    background-color: rgb(194, 180, 164) !important;
     height: 100px;
 }
 
@@ -6,6 +7,11 @@ nav {
     font-size: 30px;
 }
 
+#inicio {
+    display: flex;
+    flex-direction: row;
+    margin-top: 10px;
+}
 #iniciarsesion {
     font-size: 25px;
 }
@@ -21,14 +27,18 @@ nav {
 #buscador {
     border-radius: 50px;
     width: 400px;
-    background-color: rgba(224, 224, 224, 0.541);
+    background-color: rgba(224, 224, 224, 0.541)
 }
 .d-flex{
     margin-left: auto;
    position: absolute;
-   left: 50%;
+   left: 70%;
    transform: translateX(-50%);
 }
 li{
     list-style: none;
+}
+
+.nav-item{
+    margin:5px
 }

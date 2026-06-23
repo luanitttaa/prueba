@@ -1,1 +1,18 @@
-<p>productos works!</p>
+<div id="card">
+    @for(p of Productos; track p.id){
+    @if(p.disponibilidad){
+    <div class="card">
+        <img [src]="p.imagen" class="card-img-top" [alt]="p.nombre">
+        <div class="card-body">
+            <h5 class="card-title">{{p.nombre}}</h5>
+            <p class="card-text">{{p.descripcion}}</p>
+            <p class="card-text"> Categoria: {{p.categoria}} </p>
+            <p class="text-uppercase"> Precio: {{p.precio}}</p>
+
+            <a href="#" class="btn-card" (click)="agregarProducto(p)">Agregar al carrito</a>
+
+        </div>
+    </div>
+    }
+    }
+</div>

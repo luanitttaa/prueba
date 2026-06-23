@@ -16,20 +16,25 @@
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" routerLink='/inicio'>Inicio</a>
-        </li>
-        
-        <li class="nav-item">
-          <a class="nav-link" routerLink='/ofertas'>Ofertas</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" routerLink='/registro'>Registro</a>
-        </li>
+        <div id="inicio">
+
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" routerLink='/inicio'>Inicio</a>
+          </li>
+          
+          <li class="nav-item">
+            <a class="nav-link" routerLink='/ofertas'>Ofertas</a>
+          </li>
+        </div>
+        <img src="assets/nombrepag.png" alt="" width="240px">
       </ul>
       <form  class="d-flex" role="search">
         <input id='buscador' class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search" />
       </form>
+        <li class="nav-item">
+          <a class="nav-link" routerLink='/registro'>Registro</a>
+        </li>
+        
        <li class="nav-item">
           <a class="nav-link active" aria-current="page" routerLink='/iniciosesion'><i id="iniciarsesion" class="bi bi-person-fill"></i></a>
         </li>
@@ -37,6 +42,7 @@
         <li class="nav-item">
           <a class="nav-link active" aria-current="page" routerLink='/favoritos'><i id="favoritos" class="bi bi-heart-fill"></i></a>
         </li>
+
         <li class="nav-item">
           <a class="nav-link active" aria-current="page" routerLink='/carrito'><i id="carrito" class="bi bi-cart3"></i></a>
         </li>

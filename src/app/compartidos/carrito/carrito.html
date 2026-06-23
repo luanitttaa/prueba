@@ -1,1 +1,21 @@
-<p>carrito works!</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">Producto</th>
+            <th scope="col">Cantidad</th>
+            <th scope="col">Precio</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for( p of ProductosEnCarrito; track p.id){
+        <tr>
+            <th>{{p.imagen}}</th>
+            <td>{{p.nombre}}</td>
+            <td>{{p.stock}}</td>
+            <td>{{p.precio}}</td>
+        </tr>
+        }
+
+    </tbody>
+</table>

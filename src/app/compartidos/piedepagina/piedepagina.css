@@ -1,0 +1,18 @@
+footer {
+    display: flex;
+    background-color: rgb(194, 180, 164);
+    height:auto;
+    margin-top: 10px;
+}
+
+.foooter {
+    display: flex;
+    gap: 260px;
+}
+
+.hr-atencion {
+    display: flex;
+    justify-content: flex-start;
+    align-content: flex-end;
+    flex-direction: column;
+}
